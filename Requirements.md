@@ -8,6 +8,9 @@ Database:
 
 _You can download a free version of SQL Server 2019 Developer [here](https://www.microsoft.com/en-ca/sql-server/sql-server-downloads)._
 
+Additional software required:
+* [nodeJS](https://nodejs.org/en/download/)
+
 Required packages:
 * Microsoft.AspNetCore.Identity.EntityFrameworkCore
 * Microsoft.EntityFrameworkCore
