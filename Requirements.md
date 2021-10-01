@@ -5,6 +5,7 @@ Frameworks:
 
 Database:
 * SQL Server 2019
+
 _You can download a free version of SQL Server 2019 Developer [here](https://www.microsoft.com/en-ca/sql-server/sql-server-downloads)._
 
 Required packages:
