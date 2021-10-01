@@ -3,6 +3,10 @@ Frameworks:
 * Angular 12
 * Entity Framework Core 5.0.10
 
+Database:
+* SQL Server 2019
+_You can download a free version of SQL Server 2019 Developer [here](https://www.microsoft.com/en-ca/sql-server/sql-server-downloads)._
+
 Required packages:
 * Microsoft.AspNetCore.Identity.EntityFrameworkCore
 * Microsoft.EntityFrameworkCore
