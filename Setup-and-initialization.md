@@ -10,3 +10,6 @@ InitialCreate is a name of migration, can be something else (Ex: AddUserModel)
 * To update the actual database from migrations run the following
 
 `dotnet ef database update`
+
+# Angular installation
+Refer to [https://angular.io/guide/setup-local](https://angular.io/guide/setup-local) for initial setup
