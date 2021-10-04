@@ -4,9 +4,9 @@
 
 `dotnet ef migrations add InitialCreate -o Data/Migrations`
 
-`InitialCreate is a name of migration, can be something else (Ex: AddUserModel)`
+> InitialCreate is a name of migration, can be something else (Ex: AddUserModel)
 
-`-o specifies the path to put migration files in the example it's Data/Migrations for the sake of keeping the project structure this will be the same for everyone`
+> -o specifies the path to put migration files in the example it's Data/Migrations for the sake of keeping the project structure this will be the same for everyone
 
 * To update the actual database from migrations run the following
 
