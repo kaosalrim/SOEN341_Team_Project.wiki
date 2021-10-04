@@ -24,21 +24,21 @@ Copy the SSL folder into the client folder, located inside the project structure
 
 > Using VS Code:
 
-Open the terminal and navigate to the API folder.
+> Open the terminal and navigate to the API folder.
 
-Run the following: `dotnet watch run`
+> Run the following: `dotnet watch run`
 
-If the API is compiled successfully you should be able to navigate in your browser to https://localhost:5001/api/users and see some data
+> If the API is compiled successfully you should be able to navigate in your browser to https://localhost:5001/api/users and see some data
 
 * To run the client app
 
-Using VS code:
+> Using VS code:
 
-Open the terminal and navigate to client folder
+> Open the terminal and navigate to client folder
 
-run the following: `ng serve`
+> run the following: `ng serve`
 
-If there are no errors you can open the client app by navigating to https://localhost:4200/
+> If there are no errors you can open the client app by navigating to https://localhost:4200/
 
 _Note: if you client app is running under a different localhost port you will need to modify the StartUp.cs file inside the API folder_
 
