@@ -37,6 +37,7 @@ Showed TA GitHub account and received a positive response but told us to make th
 * index page: lower priority
 * user center: lower priority
 
-Team meeting to assign user stories values and risk assessment:
+# **Team meeting to assign user stories values and risk assessment:**
 > Conducted via Discord and recorded with a spreadsheet
+
 Spreadsheet [user story evaluation](https://docs.google.com/spreadsheets/d/1U8WYoOpw2NhfqRac6lgFCWcGQ2lpz9Cf6KW_K9gKArk/edit?usp=sharing)
