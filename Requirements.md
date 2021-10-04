@@ -3,7 +3,7 @@ Frameworks:
 * Angular 12
 * Entity Framework Core 5.0.10
 
-Database:
+Database (will only be required for later stages, for now, we will be using sqlite plugin for VS Code:
 * SQL Server 2019
 * SQL Management Studio
 
