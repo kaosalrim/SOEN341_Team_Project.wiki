@@ -19,7 +19,6 @@ Required packages:
 * Microsoft.AspNetCore.Identity.EntityFrameworkCore
 * Microsoft.EntityFrameworkCore
 * Microsoft.EntityFrameworkCore.Design
-* Microsoft.EntityFrameworkCore.SqlServer
 * Microsoft.EntityFrameworkCore.Sqlite
 
 IDEs:
