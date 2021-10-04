@@ -20,6 +20,9 @@ In order to ensure HTTPS communication please go into an "SSL" folder download t
 Copy the SSL folder into the client folder, located inside the project structure, on your machine.
 
 # Running the project
+
+Make sure you have all the requirements. The packages have to be downloaded once the project is loaded in your IDE. You can run a command to restore NuGet packages it will download and install all the packages required for the project
+
 * To run API
 
 > Using VS Code:
