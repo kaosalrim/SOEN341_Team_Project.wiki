@@ -20,6 +20,7 @@ Required packages:
 * Microsoft.EntityFrameworkCore
 * Microsoft.EntityFrameworkCore.Design
 * Microsoft.EntityFrameworkCore.SqlServer
+* Microsoft.EntityFrameworkCore.Sqlite
 
 IDEs:
 * Visual Studio 2019 Version 16.11.3
