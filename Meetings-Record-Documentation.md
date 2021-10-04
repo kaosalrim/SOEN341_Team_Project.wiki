@@ -9,9 +9,30 @@
 
 # **Team Meeting with TA:**
 ### Date: 9/23/2021 at 3:10 PM
-Showed TA GitHub account and received positive response but told us to make the following changes:
+Showed TA GitHub account and received a positive response but told us to make the following changes:
 1. Choose a framework for both front-end and back-end (e.g. Angular, express.js, Vue.js, Laravel, Angular etc.) 
 2. User stories must be in the format: “As a (type of user), I want ... because ....” 
-3. User-stories should be created using github issues and must be tagged 
-4. Not everything needs to be marked as a issue (ex. when editing the README.md file) 
+3. User stories should be created using GitHub issues and must be tagged 
+4. Not everything needs to be marked as an issue (ex. when editing the README.md file) 
 
+# **Team Meeting with TA:**
+### Date: 9/30/2021 at 3:10 PM
+1. determine the story value
+2. how to access story risk and value
+* user story points: assign based on experience
+* risk assessment: experience-based 
+3. breaking stories into tasks
+4. additional features request: 
+* index page (new question or top questions with basic info like number of answers if its an open question, if it has accepted answer)
+* user page with question and answers the user-posted (date registered may be, ranking or something)
+* question with date posted, who posted, ability to edit if it's your own, same for answers
+* button to create new questions						
+5. User stories values: 
+* account user story: critical
+* post answers: important
+* post questions: important
+* choose the best answer: high value
+* display highest rank question: lower priority
+* downvote/upvote: lower priority
+* index page: lower priority
+* user center: lower priority
