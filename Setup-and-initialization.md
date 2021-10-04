@@ -22,7 +22,7 @@ Copy the SSL folder into the client folder, located inside the project structure
 # Running the project
 * To run API
 
-Using VS Code:
+> Using VS Code:
 
 Open the terminal and navigate to the API folder.
 
