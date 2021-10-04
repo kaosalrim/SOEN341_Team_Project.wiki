@@ -18,3 +18,28 @@ Refer to [https://angular.io/guide/setup-local](https://angular.io/guide/setup-l
 In order to ensure HTTPS communication please go into an "SSL" folder download the .crt and .key files and follow the instructions in order to install the certificates provided in the text file.
 
 Copy the SSL folder into the client folder, located inside the project structure, on your machine.
+
+# Running the project
+* To run API
+Using VS Code:
+Open the terminal and navigate to the API folder.
+
+Run the following: `dotnet watch run`
+
+If the API is compiled successfully you should be able to navigate in your browser to https://localhost:5001/api/users and see some data
+
+* To run the client app
+Using VS code:
+Open the terminal and navigate to client folder
+
+run the following: `ng serve`
+
+If there are no errors you can open the client app by navigating to https://localhost:4200/
+
+_Note: if you client app is running under a different localhost port you will need to modify the StartUp.cs file inside the API folder_
+
+_Find the following line:_
+
+_`app.UseCors(policy => policy.AllowAnyHeader().AllowAnyMethod().WithOrigins("https://localhost:4200"));`_
+
+_and change the port number_
