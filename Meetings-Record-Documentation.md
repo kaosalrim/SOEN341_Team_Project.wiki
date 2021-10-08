@@ -45,4 +45,5 @@ Spreadsheet [user story evaluation](https://docs.google.com/spreadsheets/d/1U8WY
 # **Team meeting**
 ### Date: 10/07/2021 at 15:10
 > Distribute Workload
+
 > Work to be done was assigned for the first core feature through GIT assignments.
