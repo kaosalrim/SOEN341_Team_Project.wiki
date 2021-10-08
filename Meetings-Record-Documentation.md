@@ -41,3 +41,7 @@ Showed TA GitHub account and received a positive response but told us to make th
 > Conducted via Discord and recorded with a spreadsheet
 
 Spreadsheet [user story evaluation](https://docs.google.com/spreadsheets/d/1U8WYoOpw2NhfqRac6lgFCWcGQ2lpz9Cf6KW_K9gKArk/edit?usp=sharing)
+
+# **Team meeting 10/07/2021 at 15:10 **
+> Distribute Workload
+> Work to be done was assigned for the first core feature through GIT assignments.
