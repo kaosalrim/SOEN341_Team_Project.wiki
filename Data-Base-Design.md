@@ -1,3 +1,3 @@
 Initial DB design:
 
-![DB design](https://drive.google.com/file/d/1JcKaKcvOPGKSDZvjyDYOzJP_XEDJBhWD/view?usp=sharing)
+![DB design](https://github.com/kaosalrim/SOEN341_Team_Project/blob/main/Core_Model_Design.jpg)
