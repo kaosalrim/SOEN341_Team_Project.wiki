@@ -10,3 +10,6 @@ Welcome to the SOEN341_Team_Project wiki!
 * Models will only be used in the back-end DB interactions
 * Interfaces will be used whenever possible in order to simplify testing and ensure proper implementations
 
+Architectural Diagram
+
+![](https://github.com/kaosalrim/SOEN341_Team_Project/blob/isleepontree10-patch-1/Wiki_images/architecture%20diagram-Page-1.drawio%20(1).png)
