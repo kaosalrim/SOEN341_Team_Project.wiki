@@ -12,4 +12,4 @@ Welcome to the SOEN341_Team_Project wiki!
 
 Architectural Diagram
 
-![](https://github.com/kaosalrim/SOEN341_Team_Project/blob/isleepontree10-patch-1/Wiki_images/architecture%20diagram-Page-1.drawio%20(1).png)
+![](https://github.com/kaosalrim/SOEN341_Team_Project/blob/main/Wiki_images/architecture%20diagram-Page-1.drawio%20(1).png)
