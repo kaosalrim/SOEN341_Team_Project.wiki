@@ -47,3 +47,14 @@ Spreadsheet [user story evaluation](https://docs.google.com/spreadsheets/d/1U8WY
 > Distribute Workload
 
 > Work to be done was assigned for the first core feature through GIT assignments.
+
+#**Team Meeting with TA**
+### Date: 10/14/2021 at 15:10
+>TA suggested that we need to add a password
+
+>Distribute workload equally among group members
+
+>Must completely finish 1 core feature by sprint 2 and start 2nd core feature
+
+> Overall, TA gave good feedback and said the team was on the right track 
+ 
