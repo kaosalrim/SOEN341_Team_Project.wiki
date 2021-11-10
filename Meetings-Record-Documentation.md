@@ -54,4 +54,16 @@ Spreadsheet [user story evaluation](https://docs.google.com/spreadsheets/d/1U8WY
 2. Distribute workload equally among group members
 3. Must completely finish 1 core feature by sprint 2 and start 2nd core feature
 4. Overall, TA gave good feedback and said the team was on the right track 
- 
+
+# **Team Meeting with TA:**
+### Date: 11/04/2021 at 15:10
+1. Discuss the overall progression of the project
+2. TA suggestions for extra features
+* rich text formatting
+* tag system
+* search option
+* comments system
+* credit system for user ranking
+* collaborative editing
+3. The team has decided on implementing the rich text formatting feature
+  
