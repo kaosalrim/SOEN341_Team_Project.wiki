@@ -6,6 +6,7 @@ Welcome to the SOEN341_Team_Project wiki!
   * Pascal case use for compound name variables
   * Will be following Microsoft [Code quality rules](https://docs.microsoft.com/en-ca/dotnet/fundamentals/code-analysis/quality-rules/?view=vs-2022)
   * The rules and naming convention will be enforced using [Roslyn analyzers](https://github.com/dotnet/roslyn-analyzers) (The analyzer is included by default in .NET5)
+  * [StyleCopAnalyzer](https://github.com/DotNetAnalyzers/StyleCopAnalyzers) will also be used for additional rule integrity
 
 
 ## Code templating
