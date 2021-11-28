@@ -4,7 +4,8 @@ Welcome to the SOEN341_Team_Project wiki!
 * C# code
   * Private variables use _ before the name
   * Pascal case use for compound name variables
-  * The rules and naming convention will be enforced using [StyleCopAnalyzer](https://github.com/DotNetAnalyzers/StyleCopAnalyzers) 
+  * Will be following Microsoft [Code quality rules](https://docs.microsoft.com/en-ca/dotnet/fundamentals/code-analysis/quality-rules/?view=vs-2022)
+  * The rules and naming convention will be enforced using [Roslyn analyzers](https://github.com/dotnet/roslyn-analyzers)
 
 
 ## Code templating
