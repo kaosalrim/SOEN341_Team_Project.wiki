@@ -4,13 +4,13 @@
 * Front-end: HTML, CSS(bootstrap), JavaScript
 * Back-end: ASP.net Core MVC, C#, SQL
 * Shared videos from YouTube about ASP.NET core to get an idea of the language
-* Went through excel grading sheet to split up tasks between all members (made sure everyone had either a pull request or a issue to work on)
-* Discussed ideas for core-features: ask/answer questions, up/down vote the answers and accept the best question 
+* Went through excel grading sheet to split up tasks between all members (made sure everyone had either a pull request or an issue to work on)
+* Discussed ideas for core features: ask/answer questions, up/down vote the answers, and accept the best question 
 
 # **Team Meeting with TA:**
 ### Date: 9/23/2021 at 3:10 PM
 Showed TA GitHub account and received a positive response but told us to make the following changes:
-1. Choose a framework for both front-end and back-end (e.g. Angular, express.js, Vue.js, Laravel, Angular etc.) 
+1. Choose a framework for both front-end and back-end (e.g. Angular, express.js, Vue.js, Laravel, Angular, etc.) 
 2. User stories must be in the format: “As a (type of user), I want ... because ....” 
 3. User stories should be created using GitHub issues and must be tagged 
 4. Not everything needs to be marked as an issue (ex. when editing the README.md file) 
@@ -24,7 +24,7 @@ Showed TA GitHub account and received a positive response but told us to make th
 3. breaking stories into tasks
 4. additional features request: 
 * index page (new question or top questions with basic info like number of answers if its an open question, if it has accepted answer)
-* user page with question and answers the user-posted (date registered may be, ranking or something)
+* user page with a question and answers the user-posted (date registered may be, ranking or something)
 * question with date posted, who posted, ability to edit if it's your own, same for answers
 * button to create new questions						
 5. User stories values: 
@@ -66,4 +66,10 @@ Spreadsheet [user story evaluation](https://docs.google.com/spreadsheets/d/1U8WY
 * credit system for user ranking
 * collaborative editing
 3. The team has decided on implementing the rich text formatting feature
+
+# **Team Meeting with Front-end Team:**
+### Date: 11/28/2021 at 17:30
+1. Discussing the overall front-end progress
+2. Finishing the front-end issues 
+3. Discuss the test cases for core features.
   
